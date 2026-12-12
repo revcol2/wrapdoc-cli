@@ -9,6 +9,7 @@ python -m wrapdoc.cli notes.md --width 88
 ```
 
 Pass `--check` to fail instead of printing, or `--in-place` to rewrite the file.
+`--check` exits 1 when the file would change and 2 when the options are invalid.
 Tests run with `python -m unittest discover -s tests`.
 
 Known limits: width must be between 20 and 200, and tokens longer than the
